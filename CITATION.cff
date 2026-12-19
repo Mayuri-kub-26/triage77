@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this project, cite the repository and the original Banking77 paper."
+title: "Triage77: Banking77 MiniLM Router"
+type: software
+authors:
+  - family-names: Kub
+    given-names: Mayuri
+repository-code: "https://github.com/Mayuri-kub-26/triage77"
+license: MIT
+keywords:
+  - intent-classification
+  - banking77
+  - selective-classification
+  - customer-support
+references:
+  - type: conference-paper
+    title: "Efficient Intent Detection with Dual Sentence Encoders"
+    authors:
+      - family-names: Casanueva
+        given-names: Inigo
+      - family-names: Temcinas
+        given-names: Tadas
+      - family-names: Gerz
+        given-names: Daniela
+      - family-names: Henderson
+        given-names: Matthew
+      - family-names: Vulic
+        given-names: Ivan
+    year: 2020
+    container-title: "Proceedings of the 2nd Workshop on NLP for ConvAI, ACL 2020"

@@ -1,0 +1,78 @@
+label,label_name,test,train,validation,total
+Refund_not_showing_up,Refund Not Showing Up,40,146,16,202
+activate_my_card,Activate My Card,40,143,16,199
+age_limit,Age Limit,40,99,11,150
+apple_pay_or_google_pay,Apple Pay Or Google Pay,40,113,13,166
+atm_support,ATM Support,39,77,9,125
+automatic_top_up,Automatic Top Up,40,114,13,167
+balance_not_updated_after_bank_transfer,Balance Not Updated After Bank Transfer,40,154,17,211
+balance_not_updated_after_cheque_or_cash_deposit,Balance Not Updated After Cheque Or Cash Deposit,40,163,18,221
+beneficiary_not_allowed,Beneficiary Not Allowed,40,140,16,196
+cancel_transfer,Cancel Transfer,40,141,16,197
+card_about_to_expire,Card About To Expire,40,116,13,169
+card_acceptance,Card Acceptance,40,53,6,99
+card_arrival,Card Arrival,40,138,15,193
+card_delivery_estimate,Card Delivery Estimate,40,101,11,152
+card_linking,Card Linking,40,125,14,179
+card_not_working,Card Not Working,40,100,11,151
+card_payment_fee_charged,Card Payment FEE Charged,40,168,19,227
+card_payment_not_recognised,Card Payment Not Recognised,40,151,17,208
+card_payment_wrong_exchange_rate,Card Payment Wrong Exchange Rate,40,150,17,207
+card_swallowed,Card Swallowed,40,55,6,101
+cash_withdrawal_charge,Cash Withdrawal Charge,40,159,18,217
+cash_withdrawal_not_recognised,Cash Withdrawal Not Recognised,40,144,16,200
+change_pin,Change PIN,40,109,12,161
+compromised_card,Compromised Card,40,77,9,126
+contactless_not_working,Contactless Not Working,40,32,3,75
+country_support,Country Support,40,116,13,169
+declined_card_payment,Declined Card Payment,40,138,15,193
+declined_cash_withdrawal,Declined Cash Withdrawal,40,156,17,213
+declined_transfer,Declined Transfer,40,120,13,173
+direct_debit_payment_not_recognised,Direct Debit Payment Not Recognised,40,164,18,222
+disposable_card_limits,Disposable Card Limits,40,109,12,161
+edit_personal_details,Edit Personal Details,40,109,12,161
+exchange_charge,Exchange Charge,40,109,12,161
+exchange_rate,Exchange Rate,40,101,11,152
+exchange_via_app,Exchange Via App,40,106,12,158
+extra_charge_on_statement,Extra Charge On Statement,40,149,17,206
+failed_transfer,Failed Transfer,40,123,14,177
+fiat_currency_support,Fiat Currency Support,40,113,13,166
+get_disposable_virtual_card,Get Disposable Virtual Card,40,87,10,137
+get_physical_card,Get Physical Card,40,95,11,146
+getting_spare_card,Getting Spare Card,40,116,13,169
+getting_virtual_card,Getting Virtual Card,40,88,10,138
+lost_or_stolen_card,Lost Or Stolen Card,40,74,8,122
+lost_or_stolen_phone,Lost Or Stolen Phone,40,109,12,161
+order_physical_card,Order Physical Card,40,108,12,160
+passcode_forgotten,Passcode Forgotten,40,95,10,145
+pending_card_payment,Pending Card Payment,40,143,16,199
+pending_cash_withdrawal,Pending Cash Withdrawal,40,129,14,183
+pending_top_up,Pending Top Up,40,134,15,189
+pending_transfer,Pending Transfer,40,133,15,188
+pin_blocked,PIN Blocked,40,103,11,154
+receiving_money,Receiving Money,40,86,9,135
+request_refund,Request Refund,40,152,17,209
+reverted_card_payment?,Reverted Card Payment?,40,145,16,201
+supported_cards_and_currencies,Supported Cards And Currencies,40,116,13,169
+terminate_account,Terminate Account,40,97,11,148
+top_up_by_bank_transfer_charge,Top Up By Bank Transfer Charge,40,100,11,151
+top_up_by_card_charge,Top Up By Card Charge,40,103,11,154
+top_up_by_cash_or_cheque,Top Up By Cash Or Cheque,40,103,11,154
+top_up_failed,Top Up Failed,40,130,15,185
+top_up_limits,Top Up Limits,40,87,10,137
+top_up_reverted,Top Up Reverted,40,131,15,186
+topping_up_by_card,Topping Up By Card,40,93,10,143
+transaction_charged_twice,Transaction Charged Twice,40,157,18,215
+transfer_fee_charged,Transfer FEE Charged,40,155,17,212
+transfer_into_account,Transfer Into Account,40,102,11,153
+transfer_not_received_by_recipient,Transfer Not Received By Recipient,40,154,17,211
+transfer_timing,Transfer Timing,40,115,13,168
+unable_to_verify_identity,Unable To Verify Identity,40,92,10,142
+verify_my_identity,Verify My Identity,40,94,10,144
+verify_source_of_funds,Verify Source Of Funds,40,102,11,153
+verify_top_up,Verify Top Up,40,113,13,166
+virtual_card_not_working,Virtual Card Not Working,40,37,4,81
+visa_or_mastercard,Visa Or Mastercard,40,122,13,175
+why_verify_identity,Why Verify Identity,40,109,12,161
+wrong_amount_of_cash_received,Wrong Amount Of Cash Received,40,162,18,220
+wrong_exchange_rate_for_cash_withdrawal,Wrong Exchange Rate For Cash Withdrawal,40,147,16,203

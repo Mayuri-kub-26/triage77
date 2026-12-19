@@ -1,0 +1,14 @@
+# Versions used for the released run (Python 3.11.8, Windows 11, CPU only).
+# Newer patch releases will probably work, but these are the tested pins.
+numpy==2.4.6
+pandas==2.2.2
+scikit-learn==1.8.0
+joblib==1.4.2
+sentence-transformers==6.2.0
+torch==2.12.0
+transformers==5.10.2
+huggingface_hub==1.18.0
+matplotlib==3.10.3
+pyarrow==21.0.0
+streamlit==1.49.1
+pytest==8.4.1

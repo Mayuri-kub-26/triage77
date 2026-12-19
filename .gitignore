@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Caches and logs that should never ship
+data/processed/embeddings_cache/
+*.log
+*.err
+
+# Local release bundles (rebuild with python src/make_release.py)
+release/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
