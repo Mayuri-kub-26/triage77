@@ -1,0 +1,18 @@
+{
+  "model_name": "banking77-minilm-router",
+  "task": "multi-class support ticket intent classification",
+  "base_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_frozen": true,
+  "num_labels": 77,
+  "embedding_dim": 384,
+  "classifier": "multinomial logistic regression",
+  "classifier_C": 30.0,
+  "abstain_threshold": 0.68,
+  "selective_accuracy_target": 0.975,
+  "max_seq_length": 256,
+  "trained_on_rows": 9999,
+  "test_rows": 3079,
+  "label_order": "alphabetical, see labels.json",
+  "decision_rule": "auto_route if max softmax probability >= abstain_threshold else human_review",
+  "notes": "The encoder was kept frozen; only the logistic head was trained. Threshold and C were selected on validation data."
+}
