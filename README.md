@@ -1,6 +1,6 @@
 # Triage77
 
-A banking support ticket router built for the Adaptive Intelligence Challenge (HackCulture x Adaption, 2026).
+A banking support ticket router built for the Adaptive Intelligence Challenge.
 
 The task is easy to describe: take a customer message, assign one of 77 banking intents, and decide whether it is safe to route automatically. If the model isn't confident, it should say so and hand the ticket to a person. I spent most of my time on that last part.
 
